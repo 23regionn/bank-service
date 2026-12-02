@@ -98,6 +98,7 @@ Email приводится к нижнему регистру.
 Нужен запущенный Docker (Testcontainers поднимает PostgreSQL).
 
 - `TransferServiceTest` - unit-тесты перевода (валидации, порядок блокировок, недостаток средств).
+- `JwtServiceTest` - выдача и проверка токена: истечение срока (через подменённый `Clock`), чужая подпись, подделанный payload.
 - `TransferControllerIntegrationTest` - MockMvc + Testcontainers: логин, перевод, ошибки, авторизация,
   параллельные встречные переводы (сумма денег сохраняется, балансы не уходят в минус).
 - `UserControllerIntegrationTest` - поиск с фильтрами и пагинацией, управление email/телефонами.
